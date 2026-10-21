@@ -1,6 +1,9 @@
 {
   flake.modules.homeManager.firefox = { config, ... }: {
-    programs.firefox.configPath = "${config.xdg.configHome}/mozilla/firefox";
+    programs.firefox = {
+      enable = true;
+      configPath = "${config.xdg.configHome}/mozilla/firefox";
+    };
   };
   flake.modules.nixos.firefox = {
     programs.firefox = {
