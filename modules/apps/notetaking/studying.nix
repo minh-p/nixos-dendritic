@@ -6,6 +6,7 @@
       pkgs.drawy
       pkgs.xournalpp
       pkgs.rnote
+      pkgs.gnome-clocks
     ];
   };
 }
