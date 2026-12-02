@@ -69,7 +69,7 @@
         color: var(--tn-fg);
       }
     '';
-    home.packages = [ pkgs.vesktop ];
+    home.packages = [ pkgs.unstable.vesktop ];
   };
   flake.modules.homeManager.discord = { pkgs, ... }: {
     home.packages = [ pkgs.discord ];

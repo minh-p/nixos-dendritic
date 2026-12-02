@@ -1,6 +1,5 @@
 {
   inputs,
-  pkgs,
   config,
   ...
 }:
@@ -11,7 +10,7 @@
     nixpkgs-unstable.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz";
   };
 
-  flake.modules.nixos.nixpkgs-unstable = {
+  flake.modules.nixos.nixpkgs-unstable = { pkgs, ... }: {
     nixpkgs.overlays = [
       (final: _prev: {
         unstable = import inputs.nixpkgs-unstable {
