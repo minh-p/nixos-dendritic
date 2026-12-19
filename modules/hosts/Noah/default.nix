@@ -69,6 +69,7 @@
       fonts
       fcitx5
       thunar
+      htop
 
       firefox
       # nvim
